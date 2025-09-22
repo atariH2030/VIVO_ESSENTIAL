@@ -1,0 +1,182 @@
+/* Estilos específicos para a página home_newuser.html */
+
+.main-container {
+  display: flex;
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #660099; /* Roxo VIVO */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  height: 100vh;
+}
+
+.sidebar-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.sidebar-header .logo {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.sidebar-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-nav li {
+  padding: 15px 0;
+  cursor: pointer;
+}
+
+.sidebar-nav li.active,
+.sidebar-nav li:hover {
+  background-color: #7a1da8;
+  border-radius: 5px;
+}
+
+.sidebar-nav a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding-left: 10px;
+}
+
+.sidebar-footer {
+  margin-top: auto; /* Empurra o logout para o final */
+}
+
+.logout {
+  color: white;
+  text-decoration: none;
+  display: block;
+  text-align: center;
+  padding: 10px;
+  background-color: #e60000;
+  border-radius: 5px;
+}
+
+/* Conteúdo Principal */
+.content {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+}
+
+.user-profile img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+/* Banner de Boas-Vindas */
+.welcome-banner {
+  background-color: #00a0e3; /* Azul VIVO */
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.welcome-banner .mascot {
+  width: 150px;
+}
+
+/* Jornada Onboarding */
+.onboarding-journey {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.journey-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.step {
+  background-color: #f0f2f5;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.step.active {
+  background-color: #ffc107; /* Amarelo para destaque */
+  font-weight: bold;
+}
+
+.btn-continue {
+  background-color: #660099;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  float: right;
+}
+
+/* Cards Inferiores */
+.cards-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.vivo-coin .coin-balance {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.vivo-coin .coin-balance a {
+  color: #660099;
+  font-weight: bold;
+}
+
+.ranking table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.ranking th,
+.ranking td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
